@@ -24,6 +24,8 @@ Giving the codes in cloudera command prompt:
 
 Coding:
 
+![I5](https://github.com/gracesyl/big-data-hadoop/blob/master/I5.png)
+
 > hdfs dfs -put shakespeare.txt /user/cloudera
 > Hdfs dfs -put word_list .txt /user/cloudera
 > Hdfs dfs -appendToFile shakespeare.txt word_list.txt /user/cloudera
