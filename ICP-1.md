@@ -42,6 +42,8 @@ Datasource:
 
 ![DATASET1](https://github.com/gracesyl/big-data-hadoop/blob/master/shakespeare.txt)
 
+![Dataset2](https://github.com/gracesyl/big-data-hadoop/blob/master/word_list.txt)
+
 
 
 
