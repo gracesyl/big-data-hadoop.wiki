@@ -12,10 +12,7 @@ Here we have first installed the cloudera as in the following:
 
 ![I1](https://github.com/gracesyl/big-data-hadoop/blob/master/I1.png)
 
-
-
-
-![1.png](C:\Users\sylvi\Pictures>1.png)
+![I2](https://github.com/gracesyl/big-data-hadoop/blob/master/I2.png)
 
 
 ![capture.png](C:\Users\sylvi\Pictures>Capture.PNG)
