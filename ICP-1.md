@@ -14,11 +14,12 @@ Here we have first installed the cloudera as in the following:
 
 ![I2](https://github.com/gracesyl/big-data-hadoop/blob/master/I2.png)
 
-
-![capture.png](C:\Users\sylvi\Pictures>Capture.PNG)
+![I3](https://github.com/gracesyl/big-data-hadoop/blob/master/I3.png)
 
 
 Giving the codes in cloudera command prompt:
+
+
 
 > hdfs dfs -put shakespeare.txt /user/cloudera
 > Hdfs dfs -put word_list .txt /user/cloudera
