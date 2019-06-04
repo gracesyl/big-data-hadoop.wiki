@@ -10,7 +10,9 @@ Cloudera software platform for data engineering,datawarehousing,machine learning
 
 Here we have first installed the cloudera as in the following:
 
-![0.png](C:\Users\sylvi\Desktop\UMKC\CSEE5590_BIGDATA_PROGAMMING_Fall2018-master\ICP1\Documentation)
+![I1](https://github.com/gracesyl/big-data-hadoop/blob/master/I1.png)
+
+
 
 
 ![1.png](C:\Users\sylvi\Pictures>1.png)
