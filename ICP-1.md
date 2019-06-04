@@ -38,6 +38,12 @@ By giving this code we can upload the datasets into cloudera and append the both
 
 This is the first ICP of Big data programming learned on june 6th 2019. 
 
+Datasource:
+
+![DATASET1](https://github.com/gracesyl/big-data-hadoop/blob/master/shakespeare.txt)
+
+
+
 
 
 
