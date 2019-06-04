@@ -27,7 +27,7 @@ Giving the codes in cloudera command prompt:
 
 By giving this code we can upload the datasets into cloudera and append the both datasets and visualize as follows:
 
-![2.png](C:\Users\sylvi\Pictures>2.png)
+
 
 This is the first ICP of Big data programming 
 
