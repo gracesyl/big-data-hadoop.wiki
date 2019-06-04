@@ -19,7 +19,10 @@ Here we have first installed the cloudera as in the following:
 
 Giving the codes in cloudera command prompt:
 
+![I4](https://github.com/gracesyl/big-data-hadoop/blob/master/I4.png)
 
+
+Coding:
 
 > hdfs dfs -put shakespeare.txt /user/cloudera
 > Hdfs dfs -put word_list .txt /user/cloudera
