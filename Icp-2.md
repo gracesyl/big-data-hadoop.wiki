@@ -6,27 +6,25 @@ problem statement:
 First one is wordcount:
 coding:
 
-cd /Desktop/WordCount
-$ sudo su hdfs
-$ hadoop fs -mkdir /user/cloudera
-$ hadoop fs -chown cloudera /user/cloudera
-$ exit
+![capture](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture.PNG)
 
-$ sudo su cloudera
-$ hadoop fs -mkdir /user/cloudera/wordcount /user/cloudera/wordcount/input 
-$ hadoop fs -put file* /user/cloudera/wordcount/input
+![capture2](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture2.png)
 
-$ mkdir -p build
-$ javac -cp /usr/lib/hadoop/*:/usr/lib/hadoop-mapreduce/* WordCount.java -d build -Xlint 
-$ jar -cvf wordcount.jar -C build/ . 
-$ hadoop jar wordcount.jar org.myorg.WordCount /user/cloudera/wordcount/input /user/cloudera/wordcount/output
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture3.png)
 
-$ hadoop fs -cat /user/cloudera/wordcount/output/*
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture4.png)
 
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture5.png)
 
-If you want to run the sample again, you first need to remove the output directory. Use the following command. 
-$ hadoop fs -rm -r /user/cloudera/wordcount/output
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture6.png)
 
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Capturelogic1.png)
 
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Capturelogic2.png)
 
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Captureoinput.png)
+
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Captureooutput.png)
+
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Capturewoutput.png)
 
