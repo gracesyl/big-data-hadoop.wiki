@@ -6,13 +6,12 @@ problem statement:
 First one is wordcount:
 coding:
 
-![capture][capture](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture.PNG)
+![I1](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp2%20documentation/Capture.PNG)
 
-![capture2](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture2.png)
+![I2](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp2%20documentation/Capture2.png)
 
-![capture3](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture3.png)
+![I3](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp2%20documentation/Capture3.png)
 
-![capture4](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture4.png)
 
 ![capture5](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture5.png)
 
