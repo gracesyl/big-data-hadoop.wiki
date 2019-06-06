@@ -6,25 +6,25 @@ problem statement:
 First one is wordcount:
 coding:
 
-![capture](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture.PNG)
+![capture][capture](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture.PNG)
 
 ![capture2](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture2.png)
 
-![](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture3.png)
+![capture3](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture3.png)
 
-![](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture4.png)
+![capture4](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture4.png)
 
-![](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture5.png)
+![capture5](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture5.png)
 
-![](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture6.png)
+![capture6](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture6.png)
 
-![](https://github.com/gracesyl/big-data-hadoop/blob/master/Capturelogic1.png)
+![capture7](https://github.com/gracesyl/big-data-hadoop/blob/master/Capturelogic1.png)
 
-![](https://github.com/gracesyl/big-data-hadoop/blob/master/Capturelogic2.png)
+![capture8](https://github.com/gracesyl/big-data-hadoop/blob/master/Capturelogic2.png)
 
-![](https://github.com/gracesyl/big-data-hadoop/blob/master/Captureoinput.png)
+![capture9](https://github.com/gracesyl/big-data-hadoop/blob/master/Captureoinput.png)
 
-![](https://github.com/gracesyl/big-data-hadoop/blob/master/Captureooutput.png)
+![capture10](https://github.com/gracesyl/big-data-hadoop/blob/master/Captureooutput.png)
 
-![](https://github.com/gracesyl/big-data-hadoop/blob/master/Capturewoutput.png)
+![capture11](https://github.com/gracesyl/big-data-hadoop/blob/master/Capturewoutput.png)
 
