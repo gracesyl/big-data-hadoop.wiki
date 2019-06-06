@@ -11,19 +11,21 @@ coding:
 ![I2](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp2%20documentation/Capture2.png)
 
 ![I3](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp2%20documentation/Capture3.png)
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp2%20documentation/Capture4.png)
 
 
-![capture5](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture5.png)
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp2%20documentation/Capture5.png)
 
-![capture6](https://github.com/gracesyl/big-data-hadoop/blob/master/Capture6.png)
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp2%20documentation/Capture6.png)
 
-![capture7](https://github.com/gracesyl/big-data-hadoop/blob/master/Capturelogic1.png)
+This is how the logic works behind.
 
-![capture8](https://github.com/gracesyl/big-data-hadoop/blob/master/Capturelogic2.png)
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp2%20documentation/Capturelogic1.png)
 
-![capture9](https://github.com/gracesyl/big-data-hadoop/blob/master/Captureoinput.png)
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp2%20documentation/Capturelogic2.png)
 
-![capture10](https://github.com/gracesyl/big-data-hadoop/blob/master/Captureooutput.png)
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp2%20documentation/Captureoinput.png)
 
-![capture11](https://github.com/gracesyl/big-data-hadoop/blob/master/Capturewoutput.png)
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp2%20documentation/Captureooutput.png)
 
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp2%20documentation/Capturewoutput.png)
