@@ -30,6 +30,12 @@ Thus the Input is given by hadoop command and the output is displayed as follows
 
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/ICP3/Documentation/Capture6.PNG)
 
+Reference
+***
+:
+auth.geeksforgeeks.org
+
+
 
 
 
