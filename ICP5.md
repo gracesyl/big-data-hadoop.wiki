@@ -95,6 +95,10 @@ using the complex dataset in query as follows:
 
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/ICP5/documentation/bonus%20complexdatasetquery%20output.PNG)
 
+grouping the complex datatype column in my query and doing the group by in hive:
+
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/ICP5/documentation/bonusfinalquerycomplex%20datatype.PNG)
+
 Thus the import and export queries are run using sqoop command in hadoop.
 
 
