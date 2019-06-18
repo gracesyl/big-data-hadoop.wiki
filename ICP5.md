@@ -85,7 +85,17 @@ Thus showing the created output pattern in a separate table as follows:
 
 ![Half bonus](https://github.com/gracesyl/big-data-hadoop/blob/master/ICP5/documentation/bonuspattern%20in%20a%20separate%20hive%20table.PNG)
 
-Thus the import and export queries are run using sqoop command in hadoop .
+2.use complex datatypes for your queries:
+
+I have created complex datatype table in hive as follows:
+
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/ICP5/documentation/dataset%20in%20hive.PNG)
+
+using the complex dataset in query as follows:
+
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/ICP5/documentation/bonus%20complexdatasetquery%20output.PNG)
+
+Thus the import and export queries are run using sqoop command in hadoop.
 
 
 
