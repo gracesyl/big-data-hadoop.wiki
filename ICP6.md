@@ -38,4 +38,8 @@ proximity:
 
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/ICP6/documentation/proximityQ.PNG)
 
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/ICP6/documentation/operationalq.PNG)
+
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/ICP6/documentation/query1.PNG)
+
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/ICP6/documentation/filmproximity.PNG)
