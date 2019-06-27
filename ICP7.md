@@ -1,5 +1,5 @@
 Hi Cassandra!!
-It is an open source and  developed Database management  systemthat has  the  ability  to handle very  vast  data●The  data  can  be distributed  over servers;  the  main  importance  of the Cassandra  is to provide service  which  has  no failure  point.
+It is an open source and  developed Database management  systemthat has  the  ability  to handle very  vast  data.The  data  can  be distributed  over servers;  the  main  importance  of the Cassandra  is to provide service  which  has  no failure  point.
 
 Write a document and include your CQL screen shots for the commands below. Use the datasets provided to you in class and create a KEYSPACE with the name “test” or use appropriate KEYSPACE according to your choice. You have the flexibility to change data according to your requirements. 
 
