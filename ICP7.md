@@ -1,5 +1,7 @@
 Hi Cassandra!!
-It is an open source and  developed Database management  systemthat has  the  ability  to handle very  vast  data.The  data  can  be distributed  over servers;  the  main  importance  of the Cassandra  is to provide service  which  has  no failure  point.
+It is an open source and  developed Database management  system that has  the  ability  to handle very  vast  data.The  data  can  be distributed  over servers;  the  main  importance  of the Cassandra  is to provide service  which  has  no failure  point.
+
+step1: Download the cassandra 3.11 with python 2.7 and java 1.8 at your local machine if these downloads are not balanced then you will not able to run queries in the cassandra terminal so make sure you do correct.
 
 Write a document and include your CQL screen shots for the commands below. Use the datasets provided to you in class and create a KEYSPACE with the name “test” or use appropriate KEYSPACE according to your choice. You have the flexibility to change data according to your requirements. 
 
