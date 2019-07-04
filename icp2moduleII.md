@@ -16,6 +16,7 @@ Here how the output comes:
 BFS:
 
 Breadth First Search: 
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/icp2moduleII/BFSDFS.PNG)
 
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/icp2moduleII/Capture1B.PNG)
 
@@ -28,6 +29,7 @@ Breadth First Search:
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/icp2moduleII/OutputB.PNG)
 
 Bonus:
+Depth First Search
 
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/icp2moduleII/DFSINPUT.PNG)
 
