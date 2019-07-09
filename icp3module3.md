@@ -12,9 +12,6 @@ Step1: By opening the source code in intellij it automatically change the versio
 
 Step2: Import the data set into the intellij with required dependencies of apache and created the dataframe directly on import and saved the file as 'survey' tempview.
 
-REFERENCES:
-
-www.Stockoverflow.com
 Step3:Do the groupby sql in scala as follows:
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp3ModuleII/groupby.PNG)
 
@@ -45,4 +42,8 @@ Step7: The bonus part of parsing the delimited comma separated values in the dat
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp3ModuleII/parsingip.PNG)
 
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/Icp3ModuleII/parsop.PNG)
+
+REFERENCES:
+
+www.Stockoverflow.com
   
