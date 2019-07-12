@@ -42,5 +42,9 @@ Localhost streaming i/p:
 O/p:
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/ICP4%20moduleII/LHSTRMGop.PNG)
 
+Limitations:
 
+pycharm directory setting was difficult.
+
+Video Link :https://drive.google.com/file/d/1RnVFN8VuP_PdSR3Y2iv7DBlbEmCiOZXP/view?usp=sharing
 
