@@ -34,7 +34,5 @@ o/p:
 
 
 
-Tools:
 
-![](https://github.com/gracesyl/big-data-hadoop/blob/master/icp8/capture3.png)
 
