@@ -8,6 +8,17 @@ Installations:
 4.intelij 
 5.scala
  step1: create the working directory in pycharm.
+wordcount:
+
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/icp8/WCip.PNG)
+
+keeping the same input text for both character count and wordcount:
+
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/icp8/ccipfile.PNG)
+
+o/p:
+
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/icp8/wcop.PNG)
 
 Character count:
 
