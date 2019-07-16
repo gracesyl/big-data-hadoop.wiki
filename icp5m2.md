@@ -29,8 +29,6 @@ print(station_data_df.columns)
 5.Output DataFrame:
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/icp5m2/DFOP.PNG)
 
-![](https://github.com/gracesyl/big-data-hadoop/blob/master/icp5m2/outputDF.PNG)
-
 6.Create vertices
 v = station_data_df.select(col("name").alias("id"), "lat", "long")
 g.vertices.show(10, False)
@@ -53,6 +51,10 @@ Degree:
 g.degrees.show(10, False)
 
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/icp5m2/degree.PNG)
+
+References:
+
+https://databricks.com/blog/2016/03/03/introducing-graphframes.html
 
 
 
