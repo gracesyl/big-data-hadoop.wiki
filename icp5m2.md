@@ -27,7 +27,7 @@ print(station_data_df.columns)
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/icp5m2/Namecol.PNG)
 
 5.Output DataFrame:
-station_data_df.write.parquet(input_path + "/data.parquet")
+![](https://github.com/gracesyl/big-data-hadoop/blob/master/icp5m2/DFOP.PNG)
 
 ![](https://github.com/gracesyl/big-data-hadoop/blob/master/icp5m2/outputDF.PNG)
 
