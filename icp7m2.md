@@ -50,4 +50,5 @@ logistic regression:
 
 References:geeksforGeeks.com
 
-
+video link:
+https://drive.google.com/open?id=1FbpjzubrxFpkYIZNLtvM-Oa8-s4d2ABv
